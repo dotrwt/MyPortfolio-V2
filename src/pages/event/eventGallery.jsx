@@ -8,6 +8,48 @@ import { optimizeCloudinaryUrl } from '../../utils/cloudinary';
 import './event.css';
 // Centralized EVENTS_DATA with live events and high-res cover photos
 export const EVENTS_DATA = {
+    'indianoil': {
+        title: 'Maa Dhumavati Oil x Indian Oil',
+        date: '23.12.2026 - 24.12.2026',
+        venue: "Hotel Gwalior Regency",
+        driveLink: 'https://drive.google.com/drive/folders/18E14idREZlxq6YX14Ze_0xQ3_MtAVYMT?usp=sharing',
+        coverImage: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104417/IMG_3411_n5qdpl.jpg',
+        images: [
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104423/IMG_3752_roudmh.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104428/IMG_4020_h2eoxg.jpg', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104423/IMG_3777_efzmpt.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104544/IMG_3549_fxvtgw.jpg', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104422/IMG_3603_u9rwel.jpg', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104765/IMG_8437_vcyf1l.heic', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104360/IMG_3703_ve4q5k.jpg', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104419/IMG_3535_cdqaf4.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104417/IMG_3411_n5qdpl.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104422/IMG_3992_og7quy.jpg', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104418/IMG_3420_gylse4.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798104419/IMG_3590_suszr1.jpg', aspect: 'portrait' },
+        ]
+    },
+    'nah': {
+        title: 'Notes & Harmony - 2026',
+        date: '01.11.2026',
+        venue: "Madhav Institute of Technology and Science, Gwalior",
+        driveLink: 'https://drive.google.com/drive/folders/1XnPqa3RR7O64ZwPbp-1IfYEVqmpTLb0c?usp=drive_link',
+        coverImage: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103188/IMG_3023_pdyyli.jpg',
+        images: [
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103188/IMG_2063_dbyefk.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103203/Instagram_post_-_20_zrfxfc.png', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103188/IMG_3023_pdyyli.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103205/Instagram_post_-_7_dsuwag.png', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103182/IMG_1804_jjp716.jpg', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103199/IMG_3106_agkuam.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103198/Instagram_post_-_3_rgyjvg.png', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103187/IMG_2525_pvxdjm.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103188/IMG_1577_rv6h2o.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103198/Instagram_post_-_19_z6tfzd.png', aspect: 'portrait' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103197/IMG_2124_mzhhw9.jpg', aspect: 'landscape' },
+            { url: 'https://res.cloudinary.com/dph28qrrx/image/upload/v1798103198/Instagram_post_-_19_z6tfzd.png', aspect: 'portrait' },
+        ]
+    },
     'bhajmanbeats': {
         title: 'Bhajman Beats',
         date: '27.09.2026',
